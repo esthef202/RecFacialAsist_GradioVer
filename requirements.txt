@@ -1,0 +1,10 @@
+gradio
+opencv-python-headless
+numpy
+pickle5
+deepface
+mtcnn
+scikit-learn
+requests
+tensorflow==2.15.0
+tf-keras==2.15.0
